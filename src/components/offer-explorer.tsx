@@ -1,10 +1,10 @@
 "use client";
 
 import { AnimatePresence, motion } from "framer-motion";
-import { PackageSearch } from "lucide-react";
+import { MessageCircle, PackageSearch } from "lucide-react";
 import { useMemo, useState } from "react";
 import type { PublicOffer, UnitLite } from "@/lib/data";
-import { cn } from "@/lib/utils";
+import { buildWaLink, cn } from "@/lib/utils";
 import { OfferCard } from "@/components/offer-card";
 
 export function OfferExplorer({
@@ -38,9 +38,18 @@ export function OfferExplorer({
           Nenhuma oferta ativa agora
         </p>
         <p className="mt-2 max-w-md text-sm text-ink/60">
-          A equipe de marketing publica novas ofertas pelo CMS com data de vigência —
-          elas entram e saem do ar sozinhas. Enquanto isso, fale com a loja.
+          No momento não há nenhuma oferta publicada por aqui — mas a loja pode ter
+          condições no balcão. Fale com a gente no WhatsApp que a gente confere para você.
         </p>
+        <a
+          href={buildWaLink(unit.phone, `Olá! Vi o site da Real Móveis de ${unit.city} e quero saber das ofertas.`)}
+          target="_blank"
+          rel="noreferrer"
+          className="mt-5 inline-flex items-center gap-2 rounded-full bg-leaf px-5 py-3 text-sm font-bold text-white transition-transform hover:-translate-y-0.5"
+        >
+          <MessageCircle className="h-4 w-4" />
+          Falar com a loja no WhatsApp
+        </a>
       </div>
     );
   }
