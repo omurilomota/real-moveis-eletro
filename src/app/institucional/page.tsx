@@ -11,53 +11,53 @@ export const dynamic = "force-dynamic";
 export const metadata = {
   title: "Institucional",
   description:
-    "A história da Real Móveis Eletro: fundada em 1978 em Junqueirópolis, hoje com 6 unidades administradas pela 2ª geração da família. Entrega e montagem grátis desde sempre.",
+    "Conheça a Real Móveis Eletro: móveis, eletrodomésticos e colchões em Junqueirópolis e região, com entrega e montagem na região. Página institucional de demonstração, com empresa fictícia.",
   alternates: { canonical: "/institucional" },
 };
 
 const timeline = [
   {
-    year: "1978",
+    marker: "01",
     title: "A primeira loja",
-    text: "A família abre a primeira loja de móveis em Junqueirópolis, com um princípio simples: preço justo e palavra cumprida.",
+    text: "Uma loja de móveis em Junqueirópolis, com um princípio simples: preço justo e palavra cumprida.",
   },
   {
-    year: "1986",
+    marker: "02",
     title: "Chegam os eletrodomésticos",
-    text: "A loja passa a vender também geladeiras, fogões e TVs — nasce a Real Móveis e Eletro que conhecemos hoje.",
+    text: "A loja passa a vender também geladeiras, fogões e TVs.",
   },
   {
-    year: "1994",
-    title: "Crediário próprio",
-    text: "A Real cria seu crediário próprio para atender quem não tinha acesso ao crédito bancário. Até hoje, a aprovação é na hora, na loja.",
+    marker: "03",
+    title: "Parcelamento na loja",
+    text: "Parcelamento conversado na loja, para caber no bolso de cada casa.",
   },
   {
-    year: "2003",
-    title: "A rede cresce",
-    text: "Novas unidades são inauguradas em cidades da região: Adamantina, Dracena, Tupi Paulista, Pacaembu e Flórida Paulista.",
+    marker: "04",
+    title: "Unidades no catálogo",
+    text: "Páginas de unidades em cidades da região: Adamantina, Dracena, Tupi Paulista, Pacaembu e Flórida Paulista, apresentadas como demonstração.",
   },
   {
-    year: "2015",
-    title: "2ª geração assume",
-    text: "A segunda geração da família assume a administração da rede, modernizando a operação sem abrir mão do atendimento de bairro.",
+    marker: "05",
+    title: "Atendimento de bairro",
+    text: "O atendimento continua próximo, com endereço, horário e WhatsApp de cada unidade.",
   },
   {
-    year: "2026",
-    title: "48 anos depois",
-    text: "São 6 unidades, centenas de colaboradores e a mesma promessa de 1978: sua casa montada, com entrega grátis, no seu tempo.",
+    marker: "06",
+    title: "Hoje, nesta demonstração",
+    text: "Uma apresentação de móveis, eletro e colchões para as casas da região, com entrega e montagem na região.",
   },
 ];
 
 const valores = [
   {
     icon: Truck,
-    title: "Entrega e montagem grátis",
-    text: "A gente leva, monta e ajusta. Sem taxa escondida, sem “frete calculado na hora”.",
+    title: "Entrega e montagem na região",
+    text: "Levamos e montamos na sua casa, na região atendida.",
   },
   {
     icon: HeartHandshake,
-    title: "Crediário na hora",
-    text: "Crédito próprio, aprovado na loja, conversado de pessoa para pessoa.",
+    title: "Parcele suas compras",
+    text: "Parcelamento no cartão ou em condições conversadas na loja, de pessoa para pessoa.",
   },
   {
     icon: ShieldCheck,
@@ -93,14 +93,13 @@ export default async function InstitucionalPage() {
                 Institucional
               </p>
               <h1 className="display-tight mt-4 text-5xl sm:text-7xl">
-                48 anos de
+                Palavra cumprida,
                 <br />
-                <span className="text-brand">palavra cumprida</span>
+                <span className="text-brand">perto de você</span>
               </h1>
               <p className="mt-6 max-w-xl leading-relaxed text-white/70">
-                Da primeira loja de móveis em Junqueirópolis a uma rede de {units.length}{" "}
-                unidades no interior paulista. Uma história escrita em sala de estar de
-                cliente.
+                Uma loja de móveis e eletro em Junqueirópolis e região. Nesta
+                demonstração, cada unidade tem endereço, horário e WhatsApp.
               </p>
             </Reveal>
           </div>
@@ -112,12 +111,16 @@ export default async function InstitucionalPage() {
             <h2 className="display-tight text-4xl text-ink sm:text-5xl">
               Linha do tempo
             </h2>
+            <p className="mt-3 max-w-xl text-sm leading-relaxed text-ink/50">
+              História fictícia de demonstração, sem anos ou números de uma empresa
+              real.
+            </p>
           </Reveal>
           <div className="relative mt-14">
             <div className="absolute left-[19px] top-0 h-full w-px bg-ink/15 sm:left-1/2" />
             <div className="space-y-12">
               {timeline.map((t, i) => (
-                <Reveal key={t.year} delay={0.05}>
+                <Reveal key={t.marker} delay={0.05}>
                   <div
                     className={`relative flex flex-col gap-4 sm:flex-row sm:items-center ${
                       i % 2 === 1 ? "sm:flex-row-reverse" : ""
@@ -125,7 +128,7 @@ export default async function InstitucionalPage() {
                   >
                     <div className={`sm:w-1/2 ${i % 2 === 1 ? "sm:pl-14" : "sm:pr-14 sm:text-right"}`}>
                       <span className="display-tight text-4xl text-brand sm:text-5xl">
-                        {t.year}
+                        {t.marker}
                       </span>
                       <h3 className="mt-2 font-display text-xl font-bold uppercase tracking-tight text-ink">
                         {t.title}
@@ -148,7 +151,7 @@ export default async function InstitucionalPage() {
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <Reveal>
               <h2 className="display-tight max-w-2xl text-4xl text-ink sm:text-5xl">
-                O que não muda <span className="text-brand">nem em 48 anos</span>
+                O que não muda <span className="text-brand">no atendimento</span>
               </h2>
             </Reveal>
             <div className="mt-12 grid gap-5 sm:grid-cols-3">

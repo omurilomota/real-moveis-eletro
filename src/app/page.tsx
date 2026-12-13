@@ -26,13 +26,13 @@ export const dynamic = "force-dynamic";
 const diferenciais = [
   {
     icon: Truck,
-    title: "Entrega e montagem grátis",
-    desc: "Levamos, montamos e ajustamos na sua casa. Você só escolhe onde fica.",
+    title: "Entrega e montagem na região",
+    desc: "Levamos e montamos na sua casa, na região atendida. Você só escolhe onde fica.",
   },
   {
     icon: HandCoins,
-    title: "Crediário próprio na hora",
-    desc: "Aprocação direto na loja, sem burocracia. Parcelamos do seu jeito.",
+    title: "Parcele suas compras",
+    desc: "Parcelamento no cartão ou em condições conversadas na loja. Parcelamos do seu jeito.",
   },
   {
     icon: CalendarClock,
@@ -42,7 +42,7 @@ const diferenciais = [
   {
     icon: ShieldCheck,
     title: "Loja física de verdade",
-    desc: "6 unidades na região, com atendente de carne e osso e garantia local.",
+    desc: "Unidades na região apresentadas nesta demonstração, com endereço, horário e atendimento de cada uma.",
   },
 ];
 
@@ -61,7 +61,6 @@ export default async function HomePage() {
           "@type": "Organization",
           name: site.name,
           url: site.url,
-          foundingDate: String(site.foundedYear),
           description: site.description,
           department: units.map((u) => ({
             "@type": "Store",
@@ -96,7 +95,7 @@ export default async function HomePage() {
             <Reveal>
               <p className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.18em] backdrop-blur">
                 <BadgeCheck className="h-4 w-4 text-gold" />
-                Desde {site.foundedYear} · Junqueirópolis e região
+                Junqueirópolis e região
               </p>
             </Reveal>
 
@@ -111,9 +110,8 @@ export default async function HomePage() {
             <Reveal delay={0.2}>
               <p className="mt-6 max-w-xl text-base leading-relaxed text-white/70 sm:text-lg">
                 Móveis, eletrodomésticos e colchões com{" "}
-                <strong className="text-white">entrega e montagem grátis</strong> em{" "}
-                {units.length} unidades do interior paulista. Ofertas do mês no ar,
-                atualizadas pelo próprio time da loja.
+                <strong className="text-white">entrega e montagem na região</strong>.
+                Ofertas do mês no ar, atualizadas pelo próprio time da loja.
               </p>
             </Reveal>
 
@@ -143,9 +141,9 @@ export default async function HomePage() {
             <Reveal delay={0.45}>
               <dl className="mt-14 grid max-w-2xl grid-cols-3 gap-6 border-t border-white/15 pt-6">
                 {[
-                  [`${new Date().getFullYear() - site.foundedYear}`, "anos de história"],
-                  [String(units.length), "unidades na região"],
-                  ["Grátis", "entrega e montagem"],
+                  [String(offers.length), "ofertas no ar"],
+                  [String(units.length), "unidades nesta demonstração"],
+                  ["Na região", "entrega e montagem"],
                 ].map(([value, label]) => (
                   <div key={label}>
                     <dt className="sr-only">{label}</dt>
@@ -276,16 +274,15 @@ export default async function HomePage() {
           <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2">
             <Reveal>
               <p className="text-xs font-bold uppercase tracking-[0.24em] text-gold">
-                Nossa história
+                Conheça a Real
               </p>
               <h2 className="display-tight mt-4 text-4xl sm:text-5xl">
-                Uma história de família, <span className="text-brand">desde 1978</span>
+                Móveis e eletro para <span className="text-brand">a sua casa</span>
               </h2>
               <p className="mt-6 max-w-lg leading-relaxed text-white/70">
-                O que começou como uma pequena loja de móveis em Junqueirópolis hoje é
-                uma rede de {units.length} unidades administrada pela 2ª geração da
-                família — com o mesmo cuidado de sempre: tratar cada cliente como
-                vizinho.
+                Nesta demonstração, apresentamos uma loja de móveis e eletro em
+                Junqueirópolis e região — com um cuidado simples: tratar cada cliente
+                como vizinho.
               </p>
               <Link
                 href="/institucional"
@@ -307,9 +304,9 @@ export default async function HomePage() {
                   />
                 </div>
                 <div className="absolute -bottom-5 -left-5 hidden rounded-2xl bg-brand px-6 py-4 shadow-pop sm:block">
-                  <p className="display-tight text-3xl text-white">2ª geração</p>
+                  <p className="display-tight text-3xl text-white">Sua casa</p>
                   <p className="text-xs font-semibold uppercase tracking-wider text-white/70">
-                    à frente da rede
+                    móveis, eletro e colchões
                   </p>
                 </div>
               </div>

@@ -21,10 +21,14 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} — Móveis e Eletro desde 1978`,
+    default: `${site.name} — Móveis e Eletro`,
     template: `%s · ${site.name}`,
   },
   description: site.description,
+  robots: {
+    index: false,
+    follow: false,
+  },
   openGraph: {
     type: "website",
     locale: "pt_BR",
