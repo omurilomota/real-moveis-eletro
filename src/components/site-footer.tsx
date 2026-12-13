@@ -66,7 +66,9 @@ export async function SiteFooter() {
                   </p>
                   <p className="mt-0.5 flex items-center gap-1.5 text-xs text-white/50">
                     <MessageCircle className="h-3 w-3 shrink-0" />
-                    {u.phoneDisplay}
+                    <a href={`tel:+${u.phone}`} className="hover:text-white">
+                      {u.phoneDisplay}
+                    </a>
                   </p>
                   <p className="mt-0.5 flex items-center gap-1.5 text-xs text-white/50">
                     <Clock className="h-3 w-3 shrink-0" />
@@ -90,9 +92,6 @@ export async function SiteFooter() {
             <Link href="/admin" className="hover:text-white">
               CMS
             </Link>
-            <span className="rounded-full border border-white/15 px-2.5 py-1">
-              Site monitorado 24/7
-            </span>
           </p>
         </div>
 
