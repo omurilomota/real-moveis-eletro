@@ -11,7 +11,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Unidades",
   description:
-    "Conheça as 6 unidades da Real Móveis Eletro: Junqueirópolis, Adamantina, Dracena, Flórida Paulista, Pacaembu e Tupi Paulista. Endereço, horários e WhatsApp de cada loja.",
+    "Conheça as unidades da Real Móveis Eletro apresentadas nesta demonstração: Junqueirópolis, Adamantina, Dracena, Flórida Paulista, Pacaembu e Tupi Paulista. Endereço, horários e WhatsApp de cada loja.",
   alternates: { canonical: "/unidades" },
 };
 
@@ -26,8 +26,8 @@ export default async function UnidadesPage() {
           Nossas <span className="text-brand">unidades</span>
         </h1>
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink/60">
-          Cada unidade tem página própria com endereço, horários, mapa e WhatsApp —
-          tudo indexado para quem pesquisa “móveis perto de mim”.
+          Cada unidade desta demonstração tem página própria com endereço, horários,
+          mapa e WhatsApp — tudo em um só lugar para quem procura uma loja na região.
         </p>
 
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">

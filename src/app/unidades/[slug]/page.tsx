@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!unit) return { title: "Unidade não encontrada" };
   return {
     title: `${site.name} – ${unit.city}`,
-    description: `Loja de móveis e eletrodomésticos em ${unit.city}/${unit.state}. ${unit.address}. WhatsApp ${unit.phoneDisplay}. ${unit.hours}. Entrega e montagem grátis.`,
+    description: `Loja de móveis e eletrodomésticos em ${unit.city}/${unit.state}. ${unit.address}. WhatsApp ${unit.phoneDisplay}. ${unit.hours}. Entrega e montagem na região.`,
     alternates: { canonical: `/unidades/${unit.slug}` },
   };
 }

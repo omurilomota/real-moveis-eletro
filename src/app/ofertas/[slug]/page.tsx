@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${offer.name} — ${formatBRL(offer.priceCents)}`,
     description: `${offer.name} por ${formatBRL(offer.priceCents)}${
       offer.installments ? ` em ${offer.installments}` : ""
-    }. Oferta da Real Móveis Eletro com entrega e montagem grátis.`,
+    }. Oferta da Real Móveis Eletro com entrega e montagem na região.`,
     alternates: { canonical: `/ofertas/${offer.slug}` },
   };
 }
@@ -143,11 +143,11 @@ export default async function OfferPage({ params }: Props) {
             </div>
             {offer.installments && (
               <p className="mt-1 text-sm font-bold text-leaf">
-                ou {offer.installments} no cartão ou crediário
+                ou {offer.installments} — parcele suas compras
               </p>
             )}
             <p className="mt-1 text-xs font-semibold uppercase tracking-wider text-ink/40">
-              Entrega e montagem grátis na região
+              Entrega e montagem na região
             </p>
 
             <div className="mt-5">

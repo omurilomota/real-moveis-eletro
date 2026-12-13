@@ -7,10 +7,9 @@ export const site = {
     (process.env.VERCEL_URL
       ? `https://${process.env.VERCEL_URL}`
       : "http://localhost:3000"),
-  tagline: "Há 48 anos equipando as casas da região",
+  tagline: "Equipando as casas da região",
   description:
-    "Móveis, eletrodomésticos e colchões com entrega e montagem grátis. 6 unidades na região de Junqueirópolis, Adamantina, Dracena e região. Ofertas válidas por tempo limitado.",
-  foundedYear: 1978,
+    "Móveis, eletrodomésticos e colchões com entrega e montagem na região de Junqueirópolis, Adamantina, Dracena e região. Ofertas válidas por tempo limitado.",
   gaId: process.env.NEXT_PUBLIC_GA_ID ?? "",
 };
 

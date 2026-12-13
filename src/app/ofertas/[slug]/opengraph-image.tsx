@@ -93,7 +93,7 @@ export default async function Image(
                 REAL MÓVEIS ELETRO
               </span>
               <span style={{ color: "rgba(255,255,255,0.5)", fontSize: 16, fontWeight: 600, letterSpacing: "0.24em" }}>
-                DESDE 1978
+                JUNQUEIRÓPOLIS E REGIÃO
               </span>
             </div>
           </div>
@@ -145,7 +145,7 @@ export default async function Image(
           </div>
 
           <div style={{ color: "rgba(255,255,255,0.55)", fontSize: 22, fontWeight: 600 }}>
-            Entrega e montagem grátis · real-moveis-eletro.vercel.app
+            Entrega e montagem na região · real-moveis-eletro.vercel.app
           </div>
         </div>
 

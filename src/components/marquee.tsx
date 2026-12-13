@@ -1,10 +1,10 @@
 import { Sparkle } from "lucide-react";
 
 const items = [
-  "Entrega e montagem grátis",
-  "48 anos de história",
-  "6 unidades na região",
-  "Crediário próprio na hora",
+  "Entrega e montagem na região",
+  "Móveis, eletro e colchões",
+  "Lojas na região",
+  "Parcele suas compras",
   "Ofertas atualizadas toda semana",
   "Loja física de verdade, perto de você",
 ];

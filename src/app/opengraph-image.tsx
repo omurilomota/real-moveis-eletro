@@ -42,7 +42,7 @@ export default function Image() {
               REAL MÓVEIS ELETRO
             </span>
             <span style={{ color: "rgba(255,255,255,0.5)", fontSize: 18, fontWeight: 600, letterSpacing: "0.24em" }}>
-              DESDE 1978
+              JUNQUEIRÓPOLIS E REGIÃO
             </span>
           </div>
         </div>
@@ -62,7 +62,7 @@ export default function Image() {
             começa na <span style={{ color: "#e2371f" }}>Real</span>.
           </span>
           <span style={{ color: "rgba(255,255,255,0.6)", fontSize: 28, fontWeight: 600 }}>
-            Móveis, eletro e colchões · entrega e montagem grátis · 6 unidades
+            Móveis, eletro e colchões · entrega e montagem na região
           </span>
         </div>
       </div>

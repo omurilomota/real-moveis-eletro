@@ -27,7 +27,7 @@ export async function SiteFooter() {
             </div>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-white/60">
               {site.tagline}. Móveis, eletrodomésticos e colchões com entrega e
-              montagem grátis em {units.length} unidades do interior paulista.
+              montagem na região.
             </p>
             {flagship && (
               <a
@@ -82,8 +82,7 @@ export async function SiteFooter() {
 
         <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 text-xs text-white/40 sm:flex-row sm:items-center">
           <p>
-            © {new Date().getFullYear()} {site.name} — Desde {site.foundedYear}. Todos
-            os direitos reservados.
+            © {new Date().getFullYear()} {site.name}. Todos os direitos reservados.
           </p>
           <p className="flex items-center gap-4">
             <Link href="/institucional" className="hover:text-white">
@@ -94,6 +93,11 @@ export async function SiteFooter() {
             </Link>
           </p>
         </div>
+
+        <p className="mt-4 text-center text-[11px] leading-relaxed text-white/40">
+          Demonstração — empresa, contatos e ofertas fictícios. Nenhuma compra ou
+          mensagem é feita a um canal real.
+        </p>
 
         <p className="mt-4 text-center text-[10px] tracking-[0.06em] text-white/20">
           <a
